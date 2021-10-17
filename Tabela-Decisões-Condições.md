@@ -1,4 +1,4 @@
-|D|Condição|Situação para True|Situação para False|
+|Decisão|Condição|Situação para True|Situação para False|
 |:---:|:---:|:---:|:---:|
 | 38 | this == other | this == other | this != other |
 | 41 | other == NULL | other == NULL | other != NULL |
